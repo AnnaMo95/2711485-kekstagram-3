@@ -1,8 +1,8 @@
-const LengthString = (string, maxLength) => string.length <= maxLength;
+const lengthString = (string, maxLength) => string.length <= maxLength;
 
-LengthString('проверяемая строка', 20);
-LengthString('проверяемая строка', 18);
-LengthString('проверяемая строка', 10);
+lengthString('проверяемая строка', 20);
+lengthString('проверяемая строка', 18);
+lengthString('проверяемая строка', 10);
 
 
 const isPalindrome = (string) => {
@@ -10,7 +10,6 @@ const isPalindrome = (string) => {
   const reversed = cleaned.split('').reverse().join('');
   return cleaned === reversed;
 };
-
 
 isPalindrome('топот');
 isPalindrome('ДовОд');
