@@ -11,7 +11,6 @@ const isPalindrome = (string) => {
   return cleaned === reversed;
 };
 
-
 isPalindrome('топот');
 isPalindrome('ДовОд');
 isPalindrome('Кекс');
