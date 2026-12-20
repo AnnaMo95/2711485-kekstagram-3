@@ -12,7 +12,6 @@ const isPalindrome = (string) => {
 };
 
 
-
 isPalindrome('топот');
 isPalindrome('ДовОд');
 isPalindrome('Кекс');
