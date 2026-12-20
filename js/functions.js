@@ -1,8 +1,8 @@
 const lengthString = (string, maxLength) => string.length <= maxLength;
 
-LengthString('проверяемая строка', 20);
-LengthString('проверяемая строка', 18);
-LengthString('проверяемая строка', 10);
+lengthString('проверяемая строка', 20);
+lengthString('проверяемая строка', 18);
+lengthString('проверяемая строка', 10);
 
 
 const isPalindrome = (string) => {
