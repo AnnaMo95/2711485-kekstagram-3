@@ -1,4 +1,4 @@
-const LengthString = (string, maxLength) => string.length <= maxLength;
+const lengthString = (string, maxLength) => string.length <= maxLength;
 
 LengthString('проверяемая строка', 20);
 LengthString('проверяемая строка', 18);
